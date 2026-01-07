@@ -16,7 +16,7 @@ The material used in this process can impact the geochemical measurements. In th
 
 Note that sometimes pieces of the same hand sample are crushed in different ways, and therefore one sample can be associated with multiple preparation types. Samples with a long history associated with multiple studies can be difficult to trace - therefore some samples may be associated with a preparation type for some analyses and have no preparation type for others, if it was not clear whether the same powder was used.
 
-Dictionary terms available here.
+Dictionary terms available [here](https://github.com/ufarrell/sgp-geochem-methods/blob/f9b07e5d8e89a0f96be94ccb2fcf1b404b4dda36/wiki-files/dic_prep_method.csv).
 
 ## Experimental Methods
 
