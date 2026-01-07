@@ -1,6 +1,6 @@
-### Iron and Sulfur
+# Method Papers
 
-**Commonly cited method papers**
+Commonly cited method papers include: 
 
 - Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 (sequential iron)
 - Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 (pyrite, acid-volatile sulfur)
@@ -9,7 +9,7 @@
 - Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P (acid-volatile sulfur)
 - _Others_: Lord 1982 (pyrite), Raiswell (1994, 2011), Berner 1970
 
-**Notes**
+# Notes
 
 In SGP the overwhelming majority of **sequential iron**/targeted iron extractions are done using the method of Poulton and Canfield 2005, (SeqA, SeqB, SeqC), along with **pyrite-iron** measurements sensu Canfield et al. 1986 (CRS).
 
@@ -25,11 +25,15 @@ Note that Pyrite-iron, pyrite, total sulfur and pyrite-sulfur are sometimes ambi
 
 For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al. 2008, and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition (or not) of bleach. In some cases CAS is determined stoichiometrically from the mass of the BaSO4 precipitate. In other cases SO4 is measured with ICP:MS or along with isotopes using EA-IRMS. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
-The **reference standard** for sulfur isotopes is Vienna-Cañon Diablo Troilite (VCDT).
+# Reference Standards
 
-**Proxy Primer**
+The reference standard for sulfur isotopes is Vienna-Cañon Diablo Troilite (VCDT).
+
+# Proxy Primer
 
 Dr. Maya Gomes, Sulfur Isotopes: https://www.youtube.com/watch?v=5nbf9JtEVlU
+
+# Data Summary
 
 | analyte(s)                             | count_res | code                   | translation                                                         | ana_method(s)                                       |
 | -------------------------------------- | --------- | ---------------------- | ------------------------------------------------------------------- | --------------------------------------------------- |
