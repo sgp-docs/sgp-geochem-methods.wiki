@@ -1,6 +1,4 @@
-# Geochemical Methods in SGP
-
-SGP separates methodology into three steps: preparation, experimental and analytical. A brief review of each category is given below. This wiki is primarily used to keep track of **experimental methods**. 
+Methodolody in SGP is separated into three steps: preparation, experimental and analytical. A brief review of each category is given below. This wiki is primarily used to keep track of **experimental methods**. 
 
 ## Preparation Methods
 
