@@ -3,7 +3,7 @@
 * [2. Carbon](2.-Carbon)
 * [3. Carbonate Proxies](3.-Carbonate-Proxies)
 * [4. Nitrogen and Phosphorus](4.-Nitrogen-and-Phosphorus)
-* [5. Metal Isotopes](5-Laboratory-Methods)
+* [5. Metal Isotopes](5.-Metal-Isotopes)
   * [5.01 Calcium and Magnesium Isotopes](5.01-Calcium-and-Magnesium-Isotopes)
   * [5.02 Cadmium Isotopes](5.02-Cadmium-Isotopes)
   * [5.03 Chromium Isotopes](5.03-Chromium-Isotopes)
