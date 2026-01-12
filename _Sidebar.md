@@ -2,7 +2,7 @@
 * [1. Iron and Sulfur](1.-Iron-and-Sulfur)
 * [2. Carbon](2.-Carbon)
 * [3. Carbonate Proxies](3.-Carbonate-Proxies)
-  * [3.01 Carbonate] (3.01-Carbonate)
+  * [3.01 Carbonate](3.01-Carbonate)
   * [3.02 Carbonate-phase elements](3.02-Carbonate‐phase-elements)
   * [3.03 Carbonate isotopes Isotopes](3.03-Carbonate-isotopes)
   * [3.04 Cerium anomalies](3.04-Cerium-anomalies)
