@@ -1,7 +1,7 @@
 * [Home](https://github.com/ufarrell/sgp-geochem-methods/wiki)
 * [1. Iron and Sulfur](1.-Iron-and-Sulfur)
 * [2. Carbon](2.-Carbon)
- * [2.01 C, TOC and TIC](2.01-C,-TOC-and-TIC)
+  * [2.01 C, TOC and TIC](2.01-C,-TOC-and-TIC)
 * [3. Carbonate Proxies](3.-Carbonate-Proxies)
   * [3.01 Carbonate](3.01-Carbonate)
   * [3.02 Carbonate-phase Elements](3.02-Carbonate‐phase-Elements)
