@@ -12,6 +12,8 @@
   * [3.04 Cerium anomalies](3.04-Cerium-Anomalies)
   * [3.05 Iodine-Calcium (and Magnesium) ratios](3.05-Iodine‐Calcium-(and-Magnesium)-ratios)
 * [4. Nitrogen and Phosphorus](4.-Nitrogen-and-Phosphorus)
+  * [4.01 Nitrogen](4.01-Nitrogen)
+  * [4.02 Nitrogen](4.02-Phosphorus)
 * [5. Metal Isotopes](5.-Metal-Isotopes)
   * [5.01 Calcium and Magnesium Isotopes](5.01-Calcium-and-Magnesium-Isotopes)
   * [5.02 Cadmium Isotopes](5.02-Cadmium-Isotopes)
