@@ -4,7 +4,7 @@
   * [2.01 C, TOC and TIC](2.01-C,-TOC-and-TIC)
   * [2.02 Organic Carbon Isotopes](2.02-Organic-Carbon-Isotopes)
   * [2.03 Programmed Pyrolysis](2.03-Programmed-Pyrolysis)
-  * [2.04 Vitrinite Reflectance](2.04-Vitrinite-Reflectance)
+  * [2.04 Vitrinite (and Bitumen) Reflectance](2.04-Vitrinite-(and-Bitumen)-Reflectance)
 * [3. Carbonate Proxies](3.-Carbonate-Proxies)
   * [3.01 Carbonate](3.01-Carbonate)
   * [3.02 Carbonate-phase Elements](3.02-Carbonate‐phase-Elements)
