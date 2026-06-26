@@ -1,6 +1,8 @@
 This wiki is a living document. It is updated continuously and is not intended to represent a final or complete version at any one time. It is used to keep notes about [SGP](https://sgp.stanford.edu/) geochemical methods as new data is added. The structure is based on the [summaries made for SGP Phase 2](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses) (which is static and remains the reference for the [Phase 2 data release](https://sgp-search.io/search)).
 
-Methodolody in SGP is separated into three steps: preparation, experimental and analytical. A brief review of each category is given below. This wiki is primarily used to keep track of **experimental methods**. 
+Methodolody in SGP is separated into three steps: preparation, experimental and analytical. A brief review of each is given below. This wiki is primarily used to keep track of **experimental methods**. These are grouped - see menu right - according to the categories used on the SGP search website. 
+
+A full list of analytes, whether or not they are included in the Phase 2 website, is available [here](https://github.com/sgp-docs/sgp-geochem-methods/blob/4a7160e4af57be8cbdac26f3af2dfee9a9755518/wiki-files/dic_analyte_code.csv). Analytes not included in the search website usually either have minimal or no data, have been added since the Phase 2 data freeze. This dictionary was adopted from EarthChem initially, but with many additions and modifications subsequently.
 
 ## Preparation Methods
 
