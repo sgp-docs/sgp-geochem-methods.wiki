@@ -52,4 +52,6 @@ Where SGP **Proxy Primers** are available, they are linked to the relevant secti
 
 The analytical method is the final step of the geochemical analysis - how the measurements were taken. The majority are straightforward well-established methods e.g. ICP-MS, XRF, XRD.
 
-CALC or STOICH includes all calculated data (e.g. TC-TIC for organic carbon), and results calculated by stoichiometry (e.g. Fe-py after CRS).
+CALC or STOICH includes all calculated data (e.g. TC-TIC for organic carbon), and results calculated by stoichiometry (e.g. Fe-py after CRS). 
+
+Dictionary terms available [here](https://github.com/sgp-docs/sgp-geochem-methods/blob/53b97793d4f6047182bd3f75d2e7956847c23501/wiki-files/dic_ana_method.csv)
