@@ -2,7 +2,7 @@ This wiki is a living document. It is updated continuously and is not intended t
 
 Methodolody in SGP is separated into three steps: preparation, experimental and analytical. A brief review of each is given below. This wiki is primarily used to keep track of **experimental methods**. These are grouped - see menu right - according to the categories used on the SGP search website. 
 
-A full list of analytes, whether or not they are included in the Phase 2 website, is available [here](https://github.com/sgp-docs/sgp-geochem-methods/blob/4a7160e4af57be8cbdac26f3af2dfee9a9755518/wiki-files/dic_analyte_code.csv). Analytes not included in the search website usually either have minimal or no data, have been added since the Phase 2 data freeze. This dictionary was adopted from EarthChem initially, but with many additions and modifications subsequently.
+A full list of analytes, whether or not they are included in the Phase 2 website, is available [here](https://github.com/sgp-docs/sgp-geochem-methods/blob/4a7160e4af57be8cbdac26f3af2dfee9a9755518/wiki-files/dic_analyte_code.csv). Analytes not included in the search website usually either have minimal or no data, or have been added since the Phase 2 data freeze. This dictionary was adopted from EarthChem initially, but with many additions and modifications subsequently.
 
 ## Preparation Methods
 
@@ -28,7 +28,7 @@ Creating unique, simple, yet informative codes, is particularly challenging in t
 
 Further revision is anticipated as we continue these discussions and add new kinds of data. While we aim to maintain stability in our dictionary terms, improving data quality is the first priority — so users should be aware that this dictionary in particular may not remain static.
 
-The aim is to create codes which summarize essential steps, in particular if there is some debate over the relative strength of one method over another. Creating codes for newer, less established methods is generally the most difficult, as small variations in procedure are tested by different researchers. Where possible method papers, which set out all the key steps in detail, are linked to the code in the database (e.g. Poulton and Canfield, 2005 is linked to SeqA, B and C for iron speciation).
+The aim is to create codes which summarize essential steps, in particular if there is some debate over the relative strength of one method over another. Creating codes for newer, less established methods is generally the most difficult, as small variations in procedure are tested by different researchers. Where possible method papers, which set out all the key steps in detail, are linked to the code in the database (e.g. Poulton and Canfield, 2005 is linked to SeqA, SeqB and SeqC for iron speciation data).
 
 The codes are designed to be somewhat human-readable, and they are used in a modular way - the same code is used again if it is part of a longer protocol.
 
