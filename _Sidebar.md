@@ -29,5 +29,6 @@
   * [5.12 Rhenium-Osmium Isotopes](5.12-Rhenium‐Osmium-Isotopes)
   * [5.13 Strontium Isotopes](5.13-Strontium-Isotopes)
   * [5.14 Thallium Isotopes](5.14-Thallium-Isotopes)
+  * [5.15 Mercury Isotopes](5.15-Mercury-Isotopes)
 * [6. Elements](6.-Elements)
 * [7. Mineralogy/Composition](7.-Mineralogy-Composition)
